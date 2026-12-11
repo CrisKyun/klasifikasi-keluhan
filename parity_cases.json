@@ -1,152 +1,152 @@
 [
  {
-  "text": "Migrain disertai rambut tumbuh berwarna putih. dokter saya sering sakit kepada sebelah dan hanya satu titik, sampai\\ rambut di titik kepala yang sakit menjadi putih dan apabila dicabut akan terasa sakit sekali, kemudian rambut yg kemudian tumbuh berwarna putih. apa itu berbaya dok? terimakasih",
-  "label": "Neurologis",
-  "prob": 0.953841
+  "text": "Batasan normal untuk ibu hamil yang ingin makan pedas. dok apa ada batasan normal untuk ibu hamil makan pedas. karena saya tergolong suka makanan pedas, sedangkan info dari orang kalau lagi hamil terlalu sering makan pedas nanti pas bayinya sudah lahir matannya jadi belekan trs. menurut dokter gmna?",
+  "label": "Di luar cakupan",
+  "prob": 0.890977
  },
  {
-  "text": "Bolehkah menggunakan sheet mask setelah memakai masker yang lain?. selamat malam dok, saya mau nanya apa boleh memakai sheet mask setelah memakai masker lainnya seperti, peel off mask, organik mask, dll.",
-  "label": "Kulit",
-  "prob": 0.948354
- },
- {
-  "text": "Rasa aneh pada kepala yang seperti ditarik, merasa tidak sadar, dan merasa bingung sendiri. selamat siang dok. sekitaran lima tahun, saya merasa aneh di sekitaran dahi kanan saya. saya tidak mengalami sakit kepala atau pusing sama sekali, tapi saya merasa tidak nyaman. rasanya urat kepala saya seperti ditarik. saya jadi sering tidak sadar dalam melakukan sesuatu dan bingung sendiri (linglung). saya takut ada yang salah dengan saraf kepala saya. mohon bantuannya dok",
-  "label": "Neurologis",
-  "prob": 0.990857
- },
- {
-  "text": "Sakit kepala bagian atas saat duduk, berdiri, dan tiduran. dok saya mau tanya kenapah kepala saya rasanya sakit saat duduk berdiri dan tiduran kepala bagian atas belakang hidung mampet terkadang suka bunyi merambat ke kepala sakitnya.",
-  "label": "Neurologis",
-  "prob": 0.984746
- },
- {
-  "text": "Penyebab sering nyeri bahu. salam dok,  saya mau nanya, bahu saya terkadang sakit kalo membawa tas. padahal tasnya termasuk ringan. apa masalah yang dialami bahu saya? terimakasih",
+  "text": "Sakit paha belakang sebelah kanan sampai tumit. siang dok saya nyeri pada bagian paha sebelah kanan sampai tumit hingga mengganggu aktifitas sehari2. saya sudah ke dokter katanya osteorhitis dikasih obat mefenamic acid 500gr dan diclofenac sodium kok masih terasa sakit dok. obat apa yg harus saya minum untuk menghilangkan rasa sakit dan dapat beraktifitas kembali",
   "label": "Muskuloskeletal",
-  "prob": 0.945951
+  "prob": 0.827668
  },
  {
-  "text": "Mual disertai sakit kepala. hai dok...saya mau tanya sudah hampir 2minggu saya merasa mual dan sakit kepala berat...saya sudah minum obat teratur tapi hanya bisa meredakan sesaat apa yang harus saya lakukan dok",
+  "text": "Demam hanya pada kepala disertai urin menyengat dan berwarna keruh. halo dok. saya mau tanya anak saya usia nya 5bulan. sudah 2hari ini bagian kepala nya panas sampai leher saja. bak nya bau menyengat dan berwarna keruh.. apa harus langsung di bawa ke dinas kesehatan untuk di cek lebih detail nya",
+  "label": "Demam & gejala umum",
+  "prob": 0.871568
+ },
+ {
+  "text": "Penyebab kepala yang terasa pusing di sebelah kanan. saya ingin bertanya dokter, akhir akhir ini kepala saya sebelah kanan sering terasapusing sekali tetapi rasa pusingnya hanya berlangsung beberapa detik saja sudah berlangsung selama kurang lebih 3 minggu.dan sering muncul apalagi ketika sedang menunduk atau sedang membuka helm.rasa pusignya itu seperti ada ular menjalar di atas kepala saya dok dan langsung tiba tiba hilang. kira kira diagnosis pusing saya ini seperti apa dok? terimakasih",
   "label": "Neurologis",
-  "prob": 0.765211
+  "prob": 0.998044
  },
  {
-  "text": "Sering mulas dan bagian anus terasa gatal. malam dok, saya umur 20 tahun, sudah 3 kali ini waktu saya bab selalu keluar darahnya, warnanya merah segar, keluar bersama feses dan setelah itu menetes lumayan banyak. dulu saya juga pernah feses bercampur darah ketika feses sangat keras dan sakit , tapi tidak banyak dan tidak sampai menetes-netes. frekuensi bab saya akhir-akhir ini tidak teratur, kadang-kadang seminggu hanya 2 kali, padahal dulu setiap hari. seminggu yg lalu ketika saya bab, bentuk f",
+  "text": "Kelumpuhan pita suara kiri setelah laringoskopi. selamat malam dokter, saya mempunyai keluhan pita suara kiri saya lumpuh setelah di laringoskopi. kejadiannya begitu mendadak. hasil cek jantung normal, treatment selanjutnya adalah ct scan leher. pertanyaannya apakah kelumpuhan ini bisa kembali normal? apakah bisa diobati dengan tusuk akupuntur? trimakasih",
+  "label": "Muskuloskeletal",
+  "prob": 0.79515
+ },
+ {
+  "text": "Penanganan anak lemas pasca muntaber. dok. anak saya umur 18 bulan, dari hari sabtu kemarin muntah dan berak. tapi itu udah stop kemarin. tapi kenapa anak saya masih lemas dan sering tertidur, ya? tapi dia sering minta minum.",
   "label": "Pencernaan",
-  "prob": 0.940801
+  "prob": 0.551096
  },
  {
-  "text": "Apakah alergi yang dialami anak bisa dikategorikan gejala asma?. selamat malam dok, anak saya sejak usia 4 tahun sering sekali batuk saat malam. setelah melakukan berbagai pemeriksaan termasuk rongent didiagnosa alergi. seringnya batuk hanya saat malam saja, dan bisa seketika reda ketika diberi cetirizine. dia malamnya bisa batuk ketika makan yg mengandung susu sapi, atau sehabis melakukan kegiatan olahraga salah satunya seperti berlari. saat usia 6 tahun dokter menyarankan tes alergi dan memang",
+  "text": "Demam naik turun dan batuk berdahak pada bayi. siang dok. saya mau tanya anak saya umur 5 bulan. 3 hari ke belakang dia demam nya naik turun, trus saya kasih obat paracetamol. tapi sekarang di hari ke 3 dia batuk juga ada dahak nya kaya yang gatel gitu cuman demam nya udah reda. gimana ya dok cara mengatasi anak batuk dan cara mengeluarkan dahak nya?terimakasih dok.",
+  "label": "Demam & gejala umum",
+  "prob": 0.529184
+ },
+ {
+  "text": "Penanganan pada patah tulang jari kelingking tangan. dok saya mau tanya, saya kan mengalami patah tulang jari kelingking 3 bulan yang lalu karena kecelakaan posisinya patah dan agak mutar sehingga kelingking saya jadi membungkuk , tetapi saya tidak langsung bawa ke dokter untuk konsultasi dan sebagainya, malahan ke tukang urut tapi sampai sekarang jari kelingking saya masih belum bisa digerakkan , yang mau saya tanyakan apakah kalau sekarang saya ke dokter ortopedi belum terlambat dan masih bisa",
+  "label": "Muskuloskeletal",
+  "prob": 0.99898
+ },
+ {
+  "text": "Bagaimana cara mengatasi gejala katarak. siang dok ..saya fia ..saya mau tanya dok...ibu saya umur sekitar 50 an .dan beliau di bola matanya kyk terdapat garis menyerupai pancing .tpi klu di cermin tidak kelihatan .cuma ibu saya merasa ada garis tsb...sudah periksa ke dokter katanya gejala katarak saraf juga sudah kena sedikit kt dokter ..dokter juga menyuruh ibuku kontrol selama 4x 1bulan ...menurut dokter bagaimana ..adakah selain itu cara lain untuk menyembuhkan ibu saya dok..terima kasih",
+  "label": "Kulit",
+  "prob": 0.322222
+ },
+ {
+  "text": "Bagaimana cara menghilangkan jerawat pustule pada remaja 17 tahun?. selamat siang, dok saya pria usia 17 tahun. punya masalah soal jerawat pustule. jerawat saya kecil-kecil bergerombol isinya nanah dan sakit saat disentuh. bintik jerawat saya ini puncaknya berwarna putih kekuningan serta kulit kemerahan di sekitarnya. cara menghilangkan jerawat pustule ini seperti apa dokter? saya sangat frustasi sama jerawat saya ini dokter. makasih",
+  "label": "Kulit",
+  "prob": 0.998048
+ },
+ {
+  "text": "Perut terasa begah padahal makan sedikit, apa penyebabnya?. saya tiap makan dikit kenapa perut terasa begah sih dokter. makan saya juga dikit padahal dokter. ini udah sering dok saya begini. kadang ada sendawa-sendawa juga dokter. kira-kira yang bikin perut saya begah apa ya dokter? dan obat apa yang bisa saya minum?",
+  "label": "Pencernaan",
+  "prob": 0.988364
+ },
+ {
+  "text": "Obat untuk bahu tangan kanan ngilu dan sakit. dokter,  saya ingin bertanya sudah bertahun tahun bahu tangan kanan sakit sekali, apa lagi habis di gunakan pegang mouse aktivitas bekerja depan computer, akibatnya tiap jam bahu tangan kanan ngilu dan sakit, apakah ada obatnya? di pijat pun tidak sembuh makin ngilu dan bahkan sekarang kalo di gerakkan agak nyaring di tulang bahu kanan",
+  "label": "Muskuloskeletal",
+  "prob": 0.972667
+ },
+ {
+  "text": "penyebab meriang setiap malam. alo dokter:) umur saya 18th, belakangan ini saya sering merasa meriang tiap malam mulai datang, bisa dibilang mulai sore gitu dok. itu gejala apa, penyebabnya apa, dan bagaimana mengatasinya dok. terima kasih banyak:)",
+  "label": "Demam & gejala umum",
+  "prob": 0.421135
+ },
+ {
+  "text": "Sakit punggung bagian tengah setelah operasi caesar. selamat malam dok.. dok setelah saya operasi caesar saya kok sering sakit punggung bagian tengah ya dok.. sudah 5th sering kambuh disaat saya kecapekan.. saya selalu minum obat pereda nyeri disaat kambuh. solusi nya bagaimana ya dok untuk menghilangkan nyeri punggung bagian tengah ini?",
+  "label": "Muskuloskeletal",
+  "prob": 0.899535
+ },
+ {
+  "text": "bercak putih di dekat kornea mata. slamat siang dokter, sy pernh kemasukan benda asing yg menancap di mata sy yaitu (sapu lidi) pd umur 7th, dan sy sempat di larikan krmh skt dan pd wakt itu lidi yg menancap di mata sy sudah di kluarkan.. sy kira sudah tdk apa apa dok tetapi dok belakangan ini mata sy ada bercak putih di dekat kornea mata sy.. dan kemarin sy periksa ke rumah sakit tetapi mata sy tdk ada tindakan dok, hanya di kasih obat cendo minidose sama di suruh pake kacamata, hingh miyop klo",
+  "label": "Di luar cakupan",
+  "prob": 0.632708
+ },
+ {
+  "text": "Gigi yang hancur dan bagaimana menindak lanjutinya?. hai dok, saya perempuan umur 19tahun, gigi saya sudah hancur sejak muda, gigi kiri geraham saya dua sudah dixabut sedangkan geraham kanan saya sudah dicabut satu dan yg hancur dua dan akan dicabut, menyisakan tinggal satu geraham belakang bawah yang kanan dan kiri, sedangkan gigi depan atas yang kanan sudah dicabut, bagaimana kah menidak lanjutinya dok? apakah jika saya harus pasang gigi palsu disemha gigi dan jija tidak memakai gigi palsu ger",
+  "label": "Di luar cakupan",
+  "prob": 0.88684
+ },
+ {
+  "text": "Pengobatan sakit pinggang berkepanjangan. alo dok.. mama saya udh hampir seminggu sakit pinggang.. itu kira2 obat sakit pinggang apa ya dok.. trimakasih dok..",
+  "label": "Muskuloskeletal",
+  "prob": 0.996822
+ },
+ {
+  "text": "Kepala pusing saat menunduk. dok saya mau bertanya,beberapa hari ini kepala saya sering sakit ketika menunduk,,obat apa yg harus saya minum dok pdhl obat seperti neuralgyn,n bodrek sdh saya minum tp msh gk hilang\\mohon bantuan nya dok.trims",
+  "label": "Neurologis",
+  "prob": 0.970086
+ },
+ {
+  "text": "Penyebab benjolan berair di bokong yang hilang timbul. halo dok saya rama umur 20 saya memiliki cekungan pada bokong dan membenjol setelah ya merokok, setelah beberapa hari benjolan tersebut mengempes dan mengeluarkan cairan kejadian ini terjadi berulang ulang dan saat ini saya sudah berhenti merokok dan tidak benjol lagi tetapi masih keluar cairan padahal sedah kempes. saya ingin mengkonsultasikan ke dokter apa ya?",
+  "label": "Kulit",
+  "prob": 0.333688
+ },
+ {
+  "text": "Bagaimana cara menghilangkan stretchmark di paha sampai bokong?. hai dok, saya wanita 20 tahun, di paha sampai bokong saya ada stretch mark saya merasa tidak nyaman saat melihatnya dok. apakah ada cara untuk menghilangkannya dok? saya udah pakai krim penghilang stretch mark tapi nggak hilang juga dok",
+  "label": "Kulit",
+  "prob": 0.9765
+ },
+ {
+  "text": "Wajah kering dan seluruh wajah berwarna gelap setelah treatment laser. halo dok, perkenalkan nama saya bintang. saya ingin bertanya dok. bbrp hari lalu saya melakukan treatment laser dibagian hidung saya utk menghilangkan minyak/lemak berlebih. kebetulan dapat obat minum dan ternyata alergi ketika di konsumsi hingga muncul beruntusan dan gatal2 di sekitar wajah dan badan dan skrg sudah berhenti melakukan konsumsi obat minum yg diberikan. masalah saya skrg adalah wajah saya yg sangat kering dan j",
+  "label": "Kulit",
+  "prob": 0.828146
+ },
+ {
+  "text": "Sakit tifus tanpa disertai demam. saya sakit tipes tapi tidak demam melainkan dingin. apakah sakit tipes tidak harus dengan demam saja ?",
+  "label": "Demam & gejala umum",
+  "prob": 0.995934
+ },
+ {
+  "text": "Perbedaan flek darah ovulasi dengan menstruasi. saya zumrotus status saya sdh menikah, mau tanya. saya terakhir haid tgl 2-7 september, siklus haid saya 35hari. sekitar 2 minggu yg lalu ada flek coklat yg keluar dr miss v, kram perut sama, nyeri tulang punggung bawah seperti akan haid. sebelum keluar flek saya berhbungan dengan suami. bulan ini saya blm haid, kmrin saya tes pack masih negatif dok. skrg masih keputihan seperti biasa dan payudara saya terasa nyeri. yg saya tanyakan apakan dengan 2",
+  "label": "Di luar cakupan",
+  "prob": 0.994639
+ },
+ {
+  "text": "Cara mengatasi memar di sekitar tulang leher belakang. selamat pagi dok. saya pada tanggal 3 juni 2020 yang lalu, terkena insiden. dan saya dipukul oleh seseorang di bagian belakang leher saya. tepatnya di tulang leher. akibatnya, saya tidak bisa menengokkan kepala saya. ketika mencoba menengok, leher saya terasa sakit, terutama di bagian tulang leher. saya sudah coba pijit terasa sakit di tulang leher, seperti memar. saya coba ke apotek rumah sakit, diberi salep thrombophob, disuruh pakai 2x se",
+  "label": "Muskuloskeletal",
+  "prob": 0.945703
+ },
+ {
+  "text": "Mengatasi badan panas dingin yang kambuhan. dok, nenek usia berusia 65 tahun. dua minggu lalu ia kedinginan dan tibatiba panas, lalu dibawa kedokter, dan dikasih obat. awalnya sembuh, tapi lama2 panas dan dinginnya kambuh lagi lalu dibawa ke rumah sakit, dan sudah dicek di laboratorium, hasilnya normal dok, katanya cuma kena virus sama kecapekan. setelah itu dia sembuh, tapi dua hari kemudian kambuh lagi dan dibawa ke dokter spesialis dalam, katanya juga gpp dok. tapi kok panas sama dinginnya ka",
+  "label": "Demam & gejala umum",
+  "prob": 0.833573
+ },
+ {
+  "text": "Penyebab dan cara mengatasi kaki sering gatal di malam hari. selamat siang, permisi dok saya mau bertanya. kenapa setiap malam saya selu mengalami gatal-gatal, terutama dibagian kaki, sudah 5 hari ini saya merasa begini dok. sudah di kasih salep dan bedak gatal tidak kunjung sembuh. tolong ya dok solusinya",
+  "label": "Kulit",
+  "prob": 0.972013
+ },
+ {
+  "text": "Cara menghilangkan bekas luka cauter tahi lalat. halo dok saya ingin bertanya. semingguan yg lalu saya melakukan penghilangan tahi lalat dengan cauter. beberapa sudah kering dan tidak ada bekas luka. tetapi ada 1 yg bekas lukanya berwarna abu2 dan agak menonjol tidak rata dengan kulit. kalau diperhatikab seperti keloid. itu bagaimana ya dok? apa harus ada tindakan lg untuk penghilangan lg atau bgaimana? terus kalau benar jdi keloid bagaimana? terimakasih",
+  "label": "Kulit",
+  "prob": 0.999632
+ },
+ {
+  "text": "Solusi atasi benjolan kecil di telinga setelah penggunaan obat tetes telinga. halo dokter, saya ingin bertanya suami saya 21thn, sekitar 1minggu yg lalu membeli obat tetes telinga merk 'vital' dan memakai nya tanpa mengikuti dosis tertera, sekitar 3-4tetes langsung kedalam telinga sebelah kanan lalu mengorek telinganya dengan cottonbud beberapa kali. setelah 2-3hari telinganya mulai sakit hingga membuat pusing, badan panas, sakit saat mengunyah dan saat tidur miring ke kanan. saat saya cek tidak",
   "label": "Pernapasan & THT",
-  "prob": 0.90761
+  "prob": 0.90138
  },
  {
-  "text": "Nyeri Pada Tulang. dok, saya perempuan usia 17 tahun. dulu sewaktu saya kelas 2 smp (akhir), saya sempat jatuh dari sebuah panggung yang lumayan tinggi. pada saat itu, kaki kiri saya yang pertama jatuh membentur tanah. awalnya setelah jatuh, saya hanya merasakan sakit sedikit. setelah beberapa jam, saya merasakan sakit dan nyeri yang luar biasa di bagian tulang kaki kiri saya tadi. bahkan, saya sampai tidak kuat berjalan saking sakitnya. setelah beberapa saat, sakit itu hilang. saat itu kulit di",
-  "label": "Muskuloskeletal",
-  "prob": 0.996297
- },
- {
-  "text": "Cara mengatasi nyeri cedera lutut hilang timbul. sekitar tahun 2016 saya prnah mengalami cedera lutut saat main futsal, besoknya saya hanya pergi ke tukang urut, setelah bbrpa hari kemudian sembuh, namun lutut yg prnah cedera tsb sering merasa sakit apabila melakukan aktifitas fisik seperti keseleo atau seperti ada dislokasi, rasa sakit itu kadang hilang dengan cepat setelah kaki dluruskan dan terasa ada tulang yg bergeser kembali ke semula, tp kadang2 juga tdk bisa dikembalikan dan terasa sakit",
-  "label": "Muskuloskeletal",
-  "prob": 0.998533
- },
- {
-  "text": "Apakah kulit memar dapat menjadi bisul?. dok, anak saya (10thn) 2 minggu yg lalu memar dengan diameter 2,5cm di betis bagian depan. awalnya saya kira hanya memar biasa karena terbentur sesuatu saat bermain. tetapi bbrp hari kemudian, kulit di bagian memar makin kering dan mengelupas. puncaknya di hari ini saya menemukan ternyata warna memarnya sudah memudar, tetapi kulit menjadi menipis karena mengelupas, dan terlihat ada nanah di bagian tengahnya. terasa sakit hanya jika disentuh bagian tengahn",
-  "label": "Kulit",
-  "prob": 0.895541
- },
- {
-  "text": "Perawatan wajah berjerawat dan berminyak. permisi dok, saya punya kulit yang sensitif dok, terutama wajah, jerawat muncul terus dok dan mudah berminyak. gimana sih dok caranya biar wajah putih,gak jerawatan dan gak gmpang berminyak?kasih saran dok terima kasih dok",
-  "label": "Kulit",
-  "prob": 0.999878
- },
- {
-  "text": "Tidak bisa mencium bau setelah sembuh dari flu. halo dok,saya tri,4 hari lalu saya flu,dan sudah minum obat tremenza,flu sembuh tapi saya 2 hari ini ndak bisa mencium bau apa apa. tidak batuk,tidak sesak nafas. itu kenapa ya dok? gimana cara mengatasinya",
-  "label": "Pernapasan & THT",
-  "prob": 0.998902
- },
- {
-  "text": "Badan panas dan merasa kedinginan di malanm hari. selamat malam dok. saya mau bertanya. sudah 2 hari ini saya demam lumayan tinggi terutama pas waktu malam itu saya kedinginan tapi badan panas demam disertai sakit kepala yang terasa seperti cenut-cenut. mual-mual bahkan setiap makan sampek muntah. batuk disertai dahak. dan pilek kalau pas pagi atau malam saja, pas waktu badan terasa dingin pasti pilek...mohon di jawab dok. terimakasih",
-  "label": "Demam & gejala umum",
-  "prob": 0.99804
- },
- {
-  "text": "Pusing saat berdiri/ tidur terlalu cepat saat hamil 33 minggu. alo dokter, akhir2 ini saya suka pusing (terasa berputar beberapa saat) kalau posisi saya lagi tidur trs tiba2 berdiri atau sebaliknya, kondisi saya sedang hamil 33week anak kedua, sedangkan saya kalau malam sering buang air kecil, jd kalau mau bangun dr tidur mesti pelan pelan bgt, kalau bangun pelan2 gak pusing, apa itu normal terjadi pada ibu hamil? atau bahkan ada masalah pada kesehatan saya dok? tidur siang/ malam saya juga lbh ",
+  "text": "Sakit kepala yang hilang timbul. halo dok, saya siswi disalah satu sma. kebetulan waktu hari jumat, 18 agustus 2017 saya datang telat kesekolah lalu saya dihukum dgn disuruh lari 5 putaran lapangan. saya bukan orang yg gemar olahraga sehingga selesai lari kepala saya serasa digencet. setelah itu kepala saya sering tbtb sakit lalu hilang trs nanti muncul lagi. saya udh minum obat tp ttp tidak hilang2. sampai sekarang jg gahilang2, karna seringnya sakit kepala itu saya menjadi lebih sensian/emosia",
   "label": "Neurologis",
-  "prob": 0.893612
+  "prob": 0.950894
  },
  {
-  "text": "bercak dan badan terasa kaku serta sendi sakit. dok saya mau bertanya,,saya umur 29,beberapa hari ini badan terasa kaku,persendian juga sakit,leher terasa kaku dan sakit,terdapat bercak merah dan agal gatal pada bagian telapak kaki sama bagian paha,,sempet ada yg bilang gabakan ato campak,,trus dkasih suplemen ato obat penambah vitamin b,,kaya obat penghilang capek2,,paginya terasa mendingan,tp waktu uda sore sekiar jam 3an uda mulai tersa sakit semua badan dan leher mulai kaku dan sakit,,kira k",
-  "label": "Muskuloskeletal",
-  "prob": 0.661673
- },
- {
-  "text": "Kenapa di perut ada benjolan hitam yang saat di pecah keluar darah dan benda seperti batu?. dok saya ferdinand berumur 19 thbeberapa minggu yang lalu ada seperti bekas jerawat yang sudah kering d bagian perut saya berwarna seperti bintik hitam, karena saya iseng saya memencetnya hingga keluar bintik hitam keras dan ada selaput yang tersisa lalu saya tarik selaput tersebut.setelah menarik selaput tersebut terjadi pendarahan ringan dan setelah berhenti terkesan seperti ada lubang kecil dan di dala",
-  "label": "Kulit",
-  "prob": 0.884324
- },
- {
-  "text": "mengatasi batuk yang belum sembuh. selamat sore dokter, saya ingin menanyakan perihal batuk anak saya. anak saya usianya 4 tahun 10 bulan. awalnya putri saya sakit batuk tp diobatin ke bidan dan dokter umum tidak juga kunjung sembuh. kemudian kami orang tuanya membawa putri kami ke rs. dan di tanganin oleh seorang dokter spesialis anak. disana putri saya diberi obat batuk seperti ryvel dan fluimucil. namun tetap tidak kunjung sembuh. lalu dokter spesialis anak meminta kami utk ronsen n tes darah",
-  "label": "Pernapasan & THT",
-  "prob": 0.925715
- },
- {
-  "text": "tidak sengaja menelan ujung kemasan makanan berbahan plastik. siang dok. dok saya tidak sengaja ketika membuka minuman kiko ujung plastiknya tertelan saya sudah mencoba mengeluarkannya apa efek sampingnya ya dok apakah berbahaya",
+  "text": "Menelan serangga di sereal. dokter saya ingin bertanya. barusan saya makan sereal kemasan, sambil menonton tv jadi tidak terlalu memperhatikan makanan. lalu waktu sudah hampir selesai makan, saya lihat ke mangkuk ternyata ada sekitar 4 serangga yang ada di mangkuk saya, sepertinya serangga itu berasal dari dalam kemasan sereal yang saya makan. saya takut kalau secara tidak sengaja saya menelannya ketika sedang makan sambil menonton tv tadi. apakah berbahaya? terimakasih dokter.",
   "label": "Pencernaan",
-  "prob": 0.771387
- },
- {
-  "text": "Demam, pilek, dan batuk dengan riwayat tifus. dok saya memiliki riwayat penyakit tifus,, kemarin kerjaan saya terlalu over dan lagi saya mendapatkan shift 2 malam dengan tidur beralaskan tikar dengan ruangan ber ac2 hari kemarin sampai sekarang saya demam menjelang maghrib, dan apabila aktifitas saya terlalu banyak saya mulai hangat badannyasekarng saya pilek dan batuk.. tetapi bila saya tidak beraktifitas dan hanya rebahan badan saya tidak hangat.. kira\\ kenapa ya dok saya?",
-  "label": "Demam & gejala umum",
-  "prob": 0.99926
- },
- {
-  "text": "Penanganan sakit perut dan diare. dok, adik saya ada permasalah di pencernaannya. dia merasakan sakit perut gitu. setiap sakit perut dia mau buang ari besar terus. tetapi bab nya gak mencret tetapi keras gitu, udah dikasih obat sama guru uks nya obat dia tetapi masih sakit juga. itu gejala apa ya dok terus bagusnya minum obat apa?",
-  "label": "Pencernaan",
-  "prob": 0.999271
- },
- {
-  "text": "Cara menyembuhkan sakit kepala setelah keramas. halo dok, sebelumnya saya pernah mengajukan pertanyaan tentang \\kepala bagian kanan terasa sakit dan pusing setelah keramas dan bangun tidur\\, dan sudah dijawab oleh dr. iranita dyantika, namun tidak ada cara pengobatan nya hanya meredakan saja, atau tidak bisa di sembuhkan hanya meredakan saja? saya sakit kepala setelah keramas sekitar hampir 2 tahun dok, dan menurut yang dr. iranita dyantika jelaskan saya kategori nyeri kepala, apakah tidak bisa ",
-  "label": "Neurologis",
-  "prob": 0.997758
- },
- {
-  "text": "Apakah diare ada hubungannya dengan asam lambung ?. selamat siang dokter... ayah saya usia 80 tahun , kira-kira sejak 5 hari yang lalu diare ( sehari 2 x) tetapi fesesnya lunak. kalau setiap pagi suka bersendawa dan kadang siang / sore juga suka (ini gejala sudah ada sejak 5-6 bulan) , tetapi diabaikan karena tidak ada gejala klinis yang mengganggu ( aktifitas sehari-hari biasa, makan normal dan olah raga seperti biasa). konsumsi multivitamin setiap hari 1 tablet. saya berasumsi gerd, karena saa",
-  "label": "Pencernaan",
-  "prob": 0.996803
- },
- {
-  "text": "Gusi terasa nyeri setelah cabut gigi. mlm dok..gusi saya sakit paca di cabut ..ksana kmary ke dokter ga sembuh sgla mcam obat. saya bingunk..sakitnya sampai ke kepala",
-  "label": "Neurologis",
-  "prob": 0.451911
- },
- {
-  "text": "Penyebab sakit pinggang hingga ke kaki. halo dokter.ibu saya berumur 54th, ia sering mengeluh sakit dipinggang, bokong, dan juga kaki. dia juga sering merasakan kebas pada bagian jari kaki. ibu saya termasuk penderita asam urat juga. kami pernah ke dokter, dan ketika dokter memeriksa pinggang ibu saya dia mengatakan bahwa ibu saya terkena keracunan syaraf, lalu dokter memberikan obat yang ternyata dosisnya tidak tepat, ketika memakan obat itu ibu saya tidak bisa bangkit dan hanya tidur saja kare",
-  "label": "Muskuloskeletal",
-  "prob": 0.990476
- },
- {
-  "text": "Mengatasi kelebihan sel darah putih disertai badan lemas dan demam tinggi pada anak. selamat malam dok? saya punya anak umur 4 thn, anak saya 2 minggu yg lalu sakit dan di rawat di klinik. menurut dokter yg menanganinya anak saya menderita kelebihan sel darah putih, memang sebelum di rawat anak saya ada batuk pilek, serta badannya panas dok, lalu anak saya di ambil sampel darahnya, dan ternyata anak saya kelebihan sel darah putih, . tapi sampai sekarang anak saya masih kurang sehat dok, kemaren ",
-  "label": "Demam & gejala umum",
-  "prob": 0.963975
- },
- {
-  "text": "Kaku dan nyeri pada tulang. salam dok, saya sering merasa tulang2 saya kaku dan nyeri sendi. serasa seluruh tulang saya harus melamukan peregangan sampai bunyi \\kretek\\. dari leher, jari2, pinggang,lengan, pergelangan kaki. dan belakangan jempol kiri saya juga sangat kaku dan nyeri. dan biasanya baru saja saya melakukan peregangan sampai bunyi \\kretek\\, tulang dan sendi saya kembali lagi nyeri dan kaku. bahkan belum sampai 5 menit. bahayakah dok? atau ini pertanda suatu penyakit? terimakasih",
-  "label": "Muskuloskeletal",
-  "prob": 0.999542
- },
- {
-  "text": "Cara mengatasi demam pada anak usia 2 tahun. halo dokter.. saya mau tanya.. anak saya dari kemarin tiba\\ anget badanny trus pas mgrib panas 38.2 saya kasih sanmol drop 1,2ml lalu suhu ny 36.6 trus jam 3 pagi panas lgi saya kasih sanmol drop lagi. trus hari ini panas masih berlanjut sampai 39,1 lalu saya beri sanmol drop lg. makan mau minum susu mau asi juga mau. aktivitas agak sedikit lemas. yang sering terasa sakit anak saya mengeluh kaki ny sakit. yang saya tanyakan anak saya sakit apa ya dokt",
-  "label": "Demam & gejala umum",
-  "prob": 0.997425
- },
- {
-  "text": "Tersedak saat minum pada bayi. dok bayi saya baru mau masuk usia 1buln sudah 2hari ini ketika mimi di dot selalu batuk seperti tersendak ,bayi saya kalo mimi rusuh banget ngemutnya jd d tengah2 kalo lagi mimi itu selalu batuk tapi tidak sampai muntah hanya wajahnya saja sampai memerah,kebetulan bayi saya minum sufor krna asi saya tidak keluar,, bagaimana itu ya dok apa tidak apa-apa?",
-  "label": "Pencernaan",
-  "prob": 0.627245
- },
- {
-  "text": "Kenapa thermafreeze (ice pack) tidak boleh dimakan?. pagi dok.. saya mau tanya, pada minggu kemaren saya tidak sengaja makan thermafreeze / thermafreeze kemasan itu saya buka dalamnya dan saya masukan bareng ke dalam gelas bareng dengan kopi / thermafreeze saya campurkan ke dalam kopi tujuannya untuk cepat dingin.. setelah kopi saya habis, saya tidak sengaja baca kemasannya kaloa ada tulisan tidal boleh untuk di makan.. jadi ini bagaiamana dok saranyha jika saya uda terlanjur makan thermafreeze ",
-  "label": "Pencernaan",
-  "prob": 0.944376
+  "prob": 0.566299
  }
 ]

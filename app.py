@@ -30,6 +30,7 @@ CONTOH = [
     "Nyeri pinggang menjalar ke kaki setelah mengangkat beban berat",
     "Sakit kepala berdenyut disertai pusing berputar saat berdiri",
     "Badan panas tinggi dan lemas sejak 2 hari lalu",
+    "Telat haid 2 minggu dan tes kehamilan positif",
 ]
 
 
@@ -45,7 +46,7 @@ tab_klas, tab_eval, tab_tentang = st.tabs(["Klasifikasi", "Evaluasi Model", "Ten
 # ------------------------------------------------------------------ Klasifikasi
 with tab_klas:
     st.write("Tulis keluhan pasien dengan bahasa sehari-hari, lalu sistem mengelompokkannya ke salah satu "
-             "dari 6 kategori untuk membantu pengurutan awal.")
+             f"dari {len(model.classes)} kategori untuk membantu pengurutan awal.")
     st.text_area("Keluhan pasien", key="keluhan", max_chars=500, height=120,
                  placeholder="Contoh: batuk pilek sudah 3 hari dan tenggorokan sakit")
 
@@ -64,7 +65,12 @@ with tab_klas:
             if hasil["label"] is None:
                 st.warning("Tidak ada kata yang dikenali model. **Perlu ditinjau dokter.**")
             else:
-                if hasil["needs_review"]:
+                if hasil["label"] == "Di luar cakupan":
+                    st.error("**Di luar cakupan.** Keluhan ini berada di luar cakupan sistem "
+                             "(mis. haid/kehamilan, mata, gigi, atau kondisi non-umum). "
+                             f"Model mengelompokkan ini sebagai **Di luar cakupan** (keyakinan {hasil['confidence']:.0%}). "
+                             "Arahkan ke tenaga kesehatan yang sesuai.")
+                elif hasil["needs_review"]:
                     st.warning(f"**Perlu ditinjau dokter.** Keyakinan model rendah "
                                f"({hasil['confidence']:.0%}). Kategori terdekat: **{hasil['label']}**")
                 else:
@@ -118,7 +124,18 @@ with tab_tentang:
              "Sistem ini mengelompokkan keluhan tersebut secara otomatis agar dokter dapat memperoleh "
              "gambaran awal sebelum pemeriksaan.")
     st.subheader("Kategori")
-    st.write("Pernapasan & THT · Pencernaan · Kulit · Muskuloskeletal · Neurologis · Demam & gejala umum")
+    st.write("Pernapasan & THT • Pencernaan • Kulit • Muskuloskeletal • Neurologis • Demam & gejala umum • Di luar cakupan")
+    st.write("**Definisi (sesuai pelatihan model):**")
+    st.write(
+        "- **Pernapasan & THT**: keluhan saluran napas dan THT, termasuk batuk, pilek, tenggorokan, sesak/asma, serta keluhan telinga.\n"
+        "- **Pencernaan**: mual, muntah, diare, nyeri/perih perut, maag/asam lambung, dan keluhan saluran cerna.\n"
+        "- **Kulit**: gatal, ruam, bintik, jerawat, bisul, dan keluhan kulit lainnya.\n"
+        "- **Muskuloskeletal**: nyeri otot, sendi, pinggang, leher, cedera/pegal, dan keluhan gerak.\n"
+        "- **Neurologis**: sakit kepala/pusing/migrain, kesemutan, lemas saraf, dan keluhan saraf.\n"
+        "- **Demam & gejala umum**: demam/panas dan lemas **tanpa gejala dominan sistem organ lain**. "
+        "Jika disertai gejala spesifik (mis. batuk, mual, ruam), keluhan diprioritaskan ke kategori gejala tersebut.\n"
+        "- **Di luar cakupan**: keluhan di luar cakupan klinik umum ini, mis. haid/kehamilan, mata, gigi, atau kondisi non-umum."
+    )
     st.subheader("Metode")
     st.write("Preprocessing teks (huruf kecil, normalisasi kata tidak baku, stopword), TF-IDF unigram+bigram, "
              "dan Logistic Regression. Model dilatih dengan scikit-learn lalu diekspor ke `model.json`.")
@@ -128,5 +145,5 @@ with tab_tentang:
     st.subheader("Keterbatasan")
     st.write("- Label dibuat semi-otomatis dari tag topik, bukan anotasi dokter, sehingga ada label yang keliru.\n"
              "- Gaya bahasa data (konsultasi online) berbeda dari keluhan di klinik.\n"
-             "- Hanya 6 kategori; keluhan di luar cakupan (kehamilan, gigi, mata, dsb.) tidak ditangani.\n"
+             "- Kategori 'Di luar cakupan' hanya menangkap sebagian kasus; keluhan di luar cakupan tetap perlu diarahkan manual.\n"
              "- Bukan alat diagnosis dan belum divalidasi secara klinis.")
